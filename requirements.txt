@@ -1,0 +1,2 @@
+# This extension uses only Python built-in modules (json, os).
+# No external dependencies are required.

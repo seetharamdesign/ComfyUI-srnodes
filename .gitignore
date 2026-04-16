@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+# ... omitted general packaging stuff since this is a custom node repo ...
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ComfyUI / Node specific
+*.json.bak
+# Keep example JSONs but ignore potential local test JSONs if they follow a pattern
+# img_specs_*.json 
+# OR just keep it clean and only allow example files

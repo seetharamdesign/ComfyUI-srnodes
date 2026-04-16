@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "name": "Beige button-up shirt",
+      "category": "shirt",
+      "color": "beige",
+      "material": "cotton canvas",
+      "texture": "slightly textured, soft weave",
+      "detailed description": "Classic men's long-sleeved button-up shirt with a collar, chest pocket, and dark brown buttons. Styled over a white tee. Loose fit with subtle creasing.",
+      "styling prompt": "beige cotton canvas shirt, classic button-up style, slightly textured fabric, soft weave texture, loose fit, dark brown buttons, collar detail, chest pocket, layered over white t-shirt, studio lighting, flat lay composition"
+    },
+    {
+      "name": "Olive green cargo pants",
+      "category": "pants",
+      "color": "olive green",
+      "material": "canvas twill",
+      "texture": "smooth with subtle weave pattern",
+      "detailed description": "Cargo pants with large side pockets and a tapered leg. Cuffed ankles, buttoned waistband. Casual, functional design.",
+      "styling prompt": "olive green canvas twill cargo pants, smooth texture with subtle weave, large side pockets, tapered legs, cuffed ankles, buttoned waistband, casual functional style, studio lighting, flat lay composition"
+    },
+    {
+      "name": "Beige and white sneakers",
+      "category": "shoes",
+      "color": "beige and white",
+      "material": "leather and synthetic upper, rubber sole",
+      "texture": "smooth leather with stitched details, matte finish",
+      "detailed description": "Low-top sneaker with a beige base, white toe cap, and beige Nike swoosh. White laces, rubber midsole, dark outsole. Clean, minimalist design.",
+      "styling prompt": "beige and white low-top sneakers, leather and synthetic upper material, smooth matte finish, stitched details, white laces, beige Nike swoosh logo, rubber midsole, dark outsole, minimalist clean design, studio lighting, flat lay composition"
+    }
+  ]
+}
